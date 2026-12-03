@@ -19,6 +19,7 @@ def boot_django():
         BASE_DIR=BASE_DIR,
         # SECURITY WARNING: keep the secret key used in production secret!
         DEBUG=True,
+        TARGET_TYPE='SIDEREAL',
         ROOT_URLCONF=__name__,
         DATABASES={
             'default': {
